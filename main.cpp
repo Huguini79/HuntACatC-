@@ -81,10 +81,10 @@ system("clear");
                 destino.y - PosGato.y
             };
 
+            // sqrt((pow(destino.x - PosGato.x, 2) + pow(destino.y - PosGato.y, 2)))
             float magnitud = sqrt(pow(direccion.x, 2) + pow(direccion.y, 2));
 
-            // La magnitud del vector realmente sí da 1 (que eso debe dar cuando se normaliza un vector)
-            if (magnitud > 1.0f) {
+            if (magnitud > 0.0f) {
                 direccion.x /= magnitud;
                 direccion.y /= magnitud;
             }
